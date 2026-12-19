@@ -1,5 +1,14 @@
-#Prompt twice for a number: the first is the base, the second is the exponent. Calculate and print base raised to the exponent (base ** exponent).
-base = float(input("Enter the base: "))
-exponent = float(input("Enter the exponent: "))
+#Ask the user for a sentence. Print the first character and how many times it appears, then print the last character and how many times it appears
+sentence = input("Enter a sentence: ")
  
-print(base ** exponent)
+if sentence:
+    first = sentence[0]
+    last = sentence[-1]
+ 
+    print("First character:", first)
+    print("Count:", sentence.count(first))
+ 
+    print("Last character:", last)
+    print("Count:", sentence.count(last))
+else:
+    print("Please enter a sentence.")
